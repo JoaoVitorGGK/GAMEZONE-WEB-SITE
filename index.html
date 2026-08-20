@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal GameZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header class="navbar" role="banner">
+        <div class="logo">GAME<span>ZONE</span></div>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#noticias">Análises</a></li>
+                <li><a href="#noticias">Lançamentos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">O Futuro dos Games Chegou</h1>
+            <p>Confira as últimas novidades, análises completas e notícias dos jogos mais aclamados.</p>
+            
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Pesquisar jogos..." autocomplete="off">
+                <div id="search-suggestions" class="search-suggestions"></div>
+            </div>
+
+            <a href="#noticias" class="btn">Ver Catálogo</a>
+        </section>
+
+        <section id="noticias" class="cards-container" aria-label="Catálogo de Jogos">
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=600'); background-size: cover;" role="img" aria-label="Super Mario Bros. Wonder"></div>
+                <div class="card-content">
+                    <span class="tag">Plataforma</span>
+                    <h3>Super Mario Bros. Wonder</h3>
+                    <p>Uma nova aventura repleta de transformação e fases criativas no Reino das Flores.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=600'); background-size: cover;" role="img" aria-label="Street Fighter 6"></div>
+                <div class="card-content">
+                    <span class="tag">Luta</span>
+                    <h3>Street Fighter 6</h3>
+                    <p>O mais recente capítulo da lendária franquia de luta com novos modos e jogabilidade fluida.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=600'); background-size: cover;" role="img" aria-label="Spider-Man 2"></div>
+                <div class="card-content">
+                    <span class="tag">Ação</span>
+                    <h3>Spider-Man 2</h3>
+                    <p>Peter Parker e Miles Morales enfrentam o temível Venom em uma Nova York expandida.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1579373903781-fd5c0c30c4cd?q=80&w=600'); background-size: cover;" role="img" aria-label="Elden Ring"></div>
+                <div class="card-content">
+                    <span class="tag">RPG</span>
+                    <h3>Elden Ring</h3>
+                    <p>Explore as Terras Intermédias em um dos RPGs de ação em mundo aberto mais premiados da história.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=600'); background-size: cover;" role="img" aria-label="Cyberpunk 2077"></div>
+                <div class="card-content">
+                    <span class="tag">Ficção Científica</span>
+                    <h3>Cyberpunk 2077</h3>
+                    <p>Aventuras intensas em Night City, uma megalópole obcecada por poder e modificações corporais.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=600'); background-size: cover;" role="img" aria-label="God of War Ragnarök"></div>
+                <div class="card-content">
+                    <span class="tag">Ação / Aventura</span>
+                    <h3>God of War Ragnarök</h3>
+                    <p>Kratos e Atreus embarcam em uma jornada épica pelos Nove Reinos da mitologia nórdica.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">GAME<span>ZONE</span></div>
+                <p>O seu portal definitivo do universo gamer.</p>
+            </div>
+
+            <nav class="footer-links" aria-label="Links do Rodapé">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#noticias">Análises</a></li>
+                    <li><a href="#noticias">Lançamentos</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-social">
+                <h4>Redes Sociais</h4>
+                <div class="social-links">
+                    <a href="#">Twitter</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">Discord</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GameZone. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
